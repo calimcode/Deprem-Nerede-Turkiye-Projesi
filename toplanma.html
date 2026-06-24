@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toplanma Alanları - DNT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="sidebar">
+        <div class="logo">
+            <ion-icon name="pulse-outline" style="color:#ef4444; font-size:28px; margin-right:8px;"></ion-icon>
+            DNT
+        </div>
+
+        <ul class="nav-links">
+            <a href="index.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="map-outline"></ion-icon>
+                    <span>3D Canlı Harita</span>
+                </li>
+            </a>
+            <a href="istatistik.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="bar-chart-outline"></ion-icon>
+                    <span>İstatistik & Analiz</span>
+                </li>
+            </a>
+            <a href="toplanma.html" style="text-decoration: none;">
+                <li class="nav-item active">
+                    <ion-icon name="shield-checkmark-outline"></ion-icon>
+                    <span>Toplanma Alanları</span>
+                </li>
+            </a>
+            <a href="rehber.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="book-outline"></ion-icon>
+                    <span>Deprem Rehberi</span>
+                </li>
+            </a>
+            <a href="karsilastirma.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="git-compare-outline"></ion-icon>
+                    <span>Sismik Karşılaştırma</span>
+                </li>
+            </a>
+        </ul>
+    </nav>
+
+    <main class="content-area" id="main-content" data-page="gathering">
+        <section id="page-gathering" class="page-section">
+            <div class="page-header">
+                <h2>Zemin Etüdü ve Toplanma Alanları</h2>
+                <p>Yaşadığınız veya çalışmayı planladığınız binaların hasar tespit kayıtlarını, toplanma alanlarınızı ve
+                    e-Devlet (Çevre, Şehircilik ve İklim Değişikliği Bakanlığı) alt yapısındaki sorguları önceden
+                    yapmanız hayatidir.</p>
+
+                <!-- Dış Linkler (e-Devlet ve CSB API veya portal yönlendirmeleri) -->
+                <div style="display: flex; gap: 15px; margin-top: 15px;">
+                    <a href="https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-acil-toplanma-alani-sorgulama"
+                        target="_blank"
+                        style="text-decoration: none; padding: 8px 16px; background: #a855f7; color: #fff; border-radius: 8px; font-weight: 600; display:flex; align-items:center; font-size: 14px;">
+                        <ion-icon name="search-outline" style="margin-right:8px; font-size:18px;"></ion-icon> E-Devlet
+                        Toplanma Alanı Öğren
+                    </a>
+                    <a href="https://hasartespit.csb.gov.tr/" target="_blank"
+                        style="text-decoration: none; padding: 8px 16px; background: rgba(255,255,255,0.1); color: #fff; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); font-weight: 600; display:flex; align-items:center; font-size: 14px;">
+                        <ion-icon name="build-outline" style="margin-right:8px; font-size:18px;"></ion-icon> CSB Bina
+                        Hasar Sorgula
+                    </a>
+                </div>
+            </div>+
+            <!-- Liste ve Harita (simulateRoute fonksiyonu ile animasyonlu rota çizimi yapılır) -->
+            <div class="gathering-layout">
+                <div class="glass-panel gathering-list" id="gathering-list">
+                    <h3>Önerilen Acil Toplanma Noktaları</h3>
+                    <!-- JS ile dinamik olarak dolacak alan listesi -->
+                </div>
+                <!-- Harita Container -->
+                <div id="gathering-map-container" style="width: 100%; height: 100%;"></div>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+    <script src="turkeyData.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

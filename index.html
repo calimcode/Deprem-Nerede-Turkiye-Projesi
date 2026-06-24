@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deprem Nerede Türkiye</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="sidebar">
+        <div class="logo">
+            <ion-icon name="pulse-outline" style="color:#ef4444; font-size:28px; margin-right:8px;"></ion-icon>
+            DNT
+        </div>
+
+        <ul class="nav-links">
+            <a href="index.html" style="text-decoration: none;">
+                <li class="nav-item active">
+                    <ion-icon name="map-outline"></ion-icon>
+                    <span>3D Canlı Harita</span>
+                </li>
+            </a>
+            <a href="istatistik.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="bar-chart-outline"></ion-icon>
+                    <span>İstatistik & Analiz</span>
+                </li>
+            </a>
+            <a href="toplanma.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="shield-checkmark-outline"></ion-icon>
+                    <span>Toplanma Alanları</span>
+                </li>
+            </a>
+            <a href="rehber.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="book-outline"></ion-icon>
+                    <span>Deprem Rehberi</span>
+                </li>
+            </a>
+            <a href="karsilastirma.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="git-compare-outline"></ion-icon>
+                    <span>Sismik Karşılaştırma</span>
+                </li>
+            </a>
+        </ul>
+
+        <div class="live-indicator">
+            <span class="pulse"></span> Ağ Bağlı
+        </div>
+    </nav>
+
+    <main class="content-area" id="main-content" data-page="home">
+        <div id="alert-container"></div>
+
+        <div id="global-loader">
+            <div class="dnt-logo">
+                <ion-icon name="pulse-outline"></ion-icon> DNT
+            </div>
+            <div class="loader-text">SİSMİK VERİLER YÜKLENİYOR...</div>
+        </div>
+
+        <section id="page-home" class="page-section" style="display: flex; flex-direction: column; width: 100%; height: 100%; overflow: hidden;">
+            
+            <!-- ÜST BÖLÜM: 3D CANLI HARİTA (%60) -->
+            <div style="flex: 1.3; position: relative; width: 100%;">
+                <div id="map-container" style="position: absolute; top:0; left:0; width:100%; height:100%;"></div>
+
+                <div class="glass-panel legend" style="top: 20px; right: 20px; padding: 10px; opacity:0.8; transform: scale(0.9); transform-origin: top right;">
+                    <h4 style="margin-bottom:8px; color:#f8fafc; font-size:13px; font-weight:600;">Veri Katmanı</h4>
+                    <div class="legend-item" style="font-size:0.8rem; margin-bottom:5px;"><span class="color-box" style="background: #ef4444; width:10px; height:10px; box-shadow: 0 0 10px #ef4444;"></span> Son 24 Saatte Deprem</div>
+                    <div class="legend-item" style="font-size:0.8rem;"><span class="color-box" style="background: #27272a; width:10px; height:10px;"></span> Güvenli Bölge</div>
+                </div>
+
+                <!-- Canlı Sismik Akış -->
+                <!-- Sistem arka planda 30 saniyede bir tetiklenerek Kandilli verisiyle bu listeyi günceller -->
+                <div class="glass-panel live-feed-box">
+                    <h3 style="font-size: 1rem; color: #ffffff; margin-bottom: 8px; display: flex; align-items: center;"><ion-icon name="pulse-outline" style="color: #ef4444; margin-right: 8px; font-size: 1.2rem;"></ion-icon> Canlı Sismik Akış</h3>
+                    <div id="live-feed" style="overflow-y: auto; height: 140px; padding-right:5px; display:flex; flex-direction:column; gap:6px;">
+                        <div style="color: #64748b; font-size: 12px;">Bağlantı kuruluyor...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alt Kısım: 2D Fay Haritası -->
+            <div style="flex: 1; position: relative; width: 100%; background: #070709; border-top: 1px solid rgba(255,255,255,0.06); display: flex; flex-direction: column;">
+                <div style="padding: 15px 30px 5px 30px;">
+                    <h2 style="color: #e2e8f0; font-size: 18px; margin-bottom: 2px; font-weight: 700; display:flex; align-items:center;">
+                        <ion-icon name="analytics-outline" style="color: #ef4444; margin-right:8px; font-size: 20px;"></ion-icon> Türkiye Aktif Fay Hatları (MTA Vektörleri)
+                    </h2>
+                    <p style="color: #64748b; font-size: 13px;">Kırmızı alanlar ana fay zonlarını (Kuzey ve Doğu Anadolu), turuncu alanlar ikincil diri fay yapacılarını temsil etmektedir.</p>
+                </div>
+                
+                <div style="flex: 1; position: relative; width: 100%; padding: 0 20px 20px 20px;">
+                    <!-- Harita Divi (ECharts GL üzerinden WebGL ile donanım hızlandırmalı olarak render edilir) -->
+                    <div id="fault-map-container" style="width: 100%; height: 100%; background: transparent; border-radius: 8px;"></div>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts-gl@2.0.9/dist/echarts-gl.min.js"></script>
+    <script src="turkeyData.js"></script>
+    <script src="faultLinesData.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

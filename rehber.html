@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapsamlı Deprem Rehberi - DNT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="sidebar">
+        <div class="logo">
+            <ion-icon name="pulse-outline" style="color:#ef4444; font-size:28px; margin-right:8px;"></ion-icon>
+            DNT
+        </div>
+
+        <ul class="nav-links">
+            <a href="index.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="map-outline"></ion-icon>
+                    <span>3D Canlı Harita</span>
+                </li>
+            </a>
+            <a href="istatistik.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="bar-chart-outline"></ion-icon>
+                    <span>İstatistik & Analiz</span>
+                </li>
+            </a>
+            <a href="toplanma.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="shield-checkmark-outline"></ion-icon>
+                    <span>Toplanma Alanları</span>
+                </li>
+            </a>
+            <a href="rehber.html" style="text-decoration: none;">
+                <li class="nav-item active">
+                    <ion-icon name="book-outline"></ion-icon>
+                    <span>Deprem Rehberi</span>
+                </li>
+            </a>
+            <a href="karsilastirma.html" style="text-decoration: none;">
+                <li class="nav-item">
+                    <ion-icon name="git-compare-outline"></ion-icon>
+                    <span>Sismik Karşılaştırma</span>
+                </li>
+            </a>
+        </ul>
+    </nav>
+
+    <main class="content-area" id="main-content" data-page="guide">
+        <section class="page-section">
+
+            <article class="guide-article">
+                <h1 class="guide-title">Genişletilmiş Afet Yönetimi ve Hayatta Kalma Rehberi</h1>
+                <p class="guide-subtitle">Uluslararası standartlar, bilimsel makaleler ve AFAD yönergeleri göz önüne
+                    alınarak hazırlanmış, deprem öncesi, anı ve sonrasında yapmanız gerekenlerin detaylı dökümü.</p>
+
+                <!-- BÖLÜM 1 -->
+                <div class="guide-section">
+                    <h3><ion-icon name="time-outline" style="margin-right:10px;"></ion-icon> 1. Deprem Öncesi
+                        Hazırlıklar</h3>
+                    <p>Dünya üzerinde her an hissedilebilir on binlerce deprem olmaktadır. Depremi önceden tahmin etmek
+                        mümkün olmasa da, hazırlıklı olmak hayatta kalma şansınızı %80 oranında artırır.</p>
+
+                    <h4 style="color:#f8fafc; margin-top:20px;">Eşya Sabitleme (Yapısal Olmayan Riskler)</h4>
+                    <img src="./images/wall_bracket_guide_1775604196079.png" alt="Duvara Eşya Sabitleme"
+                        class="guide-image">
+                    <p>Mekanik sarsıntılarda insanları en çok yaralayan şey binaların çökmesi değil, eşyaların
+                        devrilmesidir. Yaşam alanlarındaki ağır eşyalar (dolap, beyaz eşya, yüklük vb.) mutlaka
+                        yukarıdaki görselde örneklenen <strong>çelik L-braketler ve uygun çelik dübellerle</strong>
+                        doğrudan taşıyıcı duvarlara (alçıpan değil betonarmeye) sabitlenmelidir.</p>
+
+                    <h4 style="color:#f8fafc; margin-top:30px;">Deprem Çantası Hazırlığı</h4>
+                    <img src="./images/depremcantası.png" alt="Afet Çantası" class="guide-image">
+                    <p>Deprem Çantası, sarsıntı sonrası yaşanacak kaotik "İlk 72 Saat" boyunca, profesyonel yardım
+                        gelene kadar hayatta kalmanızı sağlayacak en büyük destektir. İçerisinde:</p>
+                    <ul class="list-style">
+                        <li><strong>Kritik 72 Saat Malzemeleri:</strong> Kişi başı günlük en az 3 litre su, pişirme
+                            gerektirmeyen yüksek kalorili gıdalar (kuru üzüm, fıstık ezmesi, bisküvi).</li>
+                        <li><strong>Teknik Cihazlar:</strong> Pilli ve şarjlı el feneri (piller içinde saklanmamalı),
+                            pilli radyo (haber almak için) ve sesinizi duyurmak için düdük.</li>
+                        <li><strong>İlkyardım ve İletişim:</strong> Tam kapsamlı ilk yardım seti, düzenli kullanılan
+                            reçeteli ilaçlar, nakit para ve önemli evrakların fotokopisi.</li>
+                    </ul>
+                </div>
+
+                <!-- BÖLÜM 2 -->
+                <div class="guide-section red">
+                    <h3><ion-icon name="warning-outline" style="margin-right:10px;"></ion-icon> 2. Hayat Üçgeni ve
+                        Deprem Anı Davranışları</h3>
+                    <p>Deprem esnasında sarsıntı başlar başlamaz hareket kabiliyetiniz büyük oranda kısıtlanır. Panikle
+                        koşmaya çalışmak, asansöre yönelmek veya merdivenlere atılmak en büyük hatalardır.</p>
+
+                    <img src="./images/kapantutun.jpg" alt="Çök, Kapan, Tutun Tekniği" class="guide-image"
+                        style="margin-top: 15px; margin-bottom: 20px;">
+
+                    <ul class="list-style">
+                        <li><strong style="color:#fca5a5; font-size:1.2rem;">Hayat Üçgeni İlkesi:</strong> Evinizin
+                            tamamen yıkılma senaryosunda (pancake collapse) hayatta kalmak için hacimli ve ağırlık
+                            taşıma kapasitesi yüksek (çamaşır makinesi, bulaşık makinesi, içi kitap dolu eski tip
+                            sandıklar, çelik kasa vb.) eşyaların yanına (altına değil!) uzanmanız gerekir. Tavan çökse
+                            bile bu büyük kütleli eşyalar ezilmeyecek ve yanlarında bir üçgen (nefes boşluğu)
+                            yaratacaktır.</li>
+                        <li><strong style="color:#fca5a5; font-size:1.2rem;">ÇÖK (DROP):</strong> Sarsıntıyı
+                            hissettiğiniz an yukarıda bahsedilen taşıyıcı kolon altlarına veya sağlam eşya yanlarına
+                            yere dizlerinizin üzerine çökün.</li>
+                        <li><strong style="color:#fca5a5; font-size:1.2rem;">KAPAN (COVER):</strong> Hedef nesnenizin
+                            yanına iyice kapanıp küçülün, iki elinizle boynunuzu ve başınızı enseden kavrayarak
+                            yukarıdan düşecek döküntülere karşı koruyun.</li>
+                        <li><strong style="color:#fca5a5; font-size:1.2rem;">TUTUN (HOLD ON):</strong> Sarsıntı tamamen
+                            bitene kadar objeye veya zemine sıkıca tutunun.</li>
+                    </ul>
+                </div>
+
+                <!-- BÖLÜM 3 -->
+                <div class="guide-section green">
+                    <h3><ion-icon name="checkmark-circle-outline" style="margin-right:10px;"></ion-icon> 3. Deprem
+                        Sonrası: Tahliye ve Toplanma Alanına Ulaşım</h3>
+                    <img src="./images/depremalanı.jpg" alt="Güvenli Toplanma Alanı" class="guide-image">
+                    <ul class="list-style">
+                        <li><strong>Risk Kontrolü ve Alt Yapı Düğmeleri:</strong> Evden çıkmadan hemen önce çok hızlı
+                            şekilde gaz valfini, ardından su ve ana elektrik sigortasını kapatın! Gaz kaçağı ihtimaline
+                            karşı çakmak veya kibrit kullanmayın, sadece el feneri kullanın.</li>
+                        <li><strong>Kıyafet ve Ayakkabı:</strong> Eğer uyurken yakalandıysanız zemin cam kırıkları
+                            dolacaktır; ayakkabınızı mutlaka giyerek çıkın ve yanınıza önceden hazırladığınız "Afet
+                            Çantanızı" alın.</li>
+                        <li><strong>Tahliye Rotası:</strong> Asansörleri kesinlikle kullanmayın. Merdivenlerin hasar
+                            durumunu kontrol ederek, duvar kenarlarından ve başınızı koruyarak binayı terk edin.</li>
+                        <li><strong>Toplanma Alanı:</strong> Binadan çıkar çıkmaz haritamızdaki Toplanma Alanları
+                            sekmesinde veya E-Devlet uygulamanızda belirtilen en yakın parka/geniş açığa ilerleyin.</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Generic Scripts if needed -->
+    <script src="main.js"></script>
+</body>
+
+</html>
